@@ -1,9 +1,9 @@
 
 inventario = [
-    ["ART01", "Mouse", 3, 10],
-    ["ART02", "Teclado", 1, 10],
+    ["ART01", "Disco Duro", 3, 10],
+    ["ART02", "Bateria", 1, 10],
     ["ART03", "Monitor", 2, 5],
-    ["ART04", "USB", 20, 15],
+    ["ART04", "Patch Cord", 20, 15],
     ["ART05", "Audifonos", 1, 8]
 ]
 
